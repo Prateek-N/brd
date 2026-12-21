@@ -3,9 +3,62 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Akhila Jangam</title>
+<title>Akhila Jangam — Dec 2026 Project Plan</title>
 <link rel="stylesheet" href="../styles.css" />
 <style>
+.project-card-banner {
+  background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(4,107,210,0.10));
+  border: 1px solid rgba(16,185,129,0.35);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+.project-card-eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #10b981;
+  font-weight: 800;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.project-card-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+}
+.project-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 10px 0;
+  line-height: 1.3;
+}
+.project-card-desc {
+  font-size: 14px;
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+.project-card-tools {
+  font-size: 13px;
+  color: #94a3b8;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.10);
+}
+.project-card-tools strong {
+  color: #10b981;
+  font-weight: 700;
+}
+.project-card-tools span {
+  color: #f8fafc;
+  font-weight: 500;
+}
 .week-card-box {
   grid-column: span 3;
   background: var(--canvas-elevated);
@@ -14,34 +67,43 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border-radius: 8px;
-  transition: transform 0.15s, border-color 0.15s;
+  border-radius: 12px;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .week-card-box:hover {
-  border-color: rgba(56,189,248,0.4);
+  transform: translateY(-2px);
+  border-color: rgba(16,185,129,0.35);
+  box-shadow: var(--shadow-2);
 }
 @media (max-width:1100px){.week-card-box{grid-column:span 4}}
 @media (max-width:800px){.week-card-box{grid-column:span 6}}
 @media (max-width:520px){.week-card-box{grid-column:span 12}}
+.week-card-task {
+  font-size: 13px;
+  color: #e2e8f0;
+  line-height: 1.45;
+  margin-top: 8px;
+}
 .btn-copy-direct {
   background: #0284c7;
   color: #ffffff;
   border: 1px solid #38bdf8;
-  padding: 8px 14px;
+  padding: 9px 14px;
   font-size: 12px;
   font-weight: 700;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
   width: 100%;
-  margin-top: 12px;
-  transition: all 0.2s;
+  margin-top: 14px;
+  transition: background 0.15s ease, transform 0.12s ease;
 }
 .btn-copy-direct:hover {
   background: #0369a1;
+  transform: translateY(-1px);
 }
 .btn-view-details {
   background: transparent;
@@ -50,15 +112,21 @@
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.6px;
   cursor: pointer;
-  padding: 6px 0 0 0;
+  padding: 8px 0 0 0;
   text-align: center;
   width: 100%;
 }
 .btn-view-details:hover {
   color: #f8fafc;
   text-decoration: underline;
+}
+.toast-status {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #34d399;
+  min-height: 20px;
 }
 </style>
 </head>
@@ -68,27 +136,28 @@
 <div class="brand">
 <div class="brand-mark"></div>
 <a class="brand-title" href="../home.html">Back to Home</a>
+<div class="brand-sub">Dec 2026 Cohort</div>
 </div>
-<a class="btn btn-outline" href="../home.html">Home</a>
+<a class="btn btn-outline" href="../home.html" style="height:40px;padding:10px 20px;font-size:13px;">Home</a>
 </div>
 </div>
 <div class="wrap">
 <section class="profile-hero">
 <h1>Akhila Jangam</h1>
 <p class="title">Data Analyst</p>
-<div class="badge"><span class="dot"></span>BRIDGEPOINT CAREERS LLC</div>
+<div class="badge"><span class="dot" style="background:#10b981;"></span>BRIDGEPOINT CAREERS LLC</div>
 </section>
 
-<section class="content" style="margin-bottom:24px;">
-<div style="background:linear-gradient(135deg,rgba(14,165,233,0.12),rgba(99,102,241,0.10));border:1px solid rgba(56,189,248,0.35);border-radius:12px;padding:24px;margin-bottom:24px;box-shadow:0 4px 20px rgba(0,0,0,0.35);">
-  <div style="font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#38bdf8;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:6px;">
-    <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#38bdf8;"></span>
-    Sample 3-Month Project · Starting Sep 14, 2026
+<section class="content" style="padding-bottom:24px;">
+<div class="project-card-banner">
+  <div class="project-card-eyebrow">
+    <span class="project-card-dot"></span>
+    12-Week Project · Dec 21, 2026 – Mar 14, 2027
   </div>
-  <h2 style="font-size:22px;font-weight:700;color:#ffffff;margin:0 0 10px 0;line-height:1.3;">E-Commerce Customer Retention &amp; Sales Performance Analytics</h2>
-  <p style="font-size:14px;color:#e2e8f0;line-height:1.6;margin:0 0 16px 0;">Clean, validate, and analyze multi-channel retail sales data to build customer segmentation models, track monthly revenue velocity, and deliver interactive Power BI dashboards.</p>
-  <div style="font-size:13px;color:#94a3b8;padding-top:14px;border-top:1px solid rgba(255,255,255,0.1);">
-    <strong style="color:#38bdf8;font-weight:700;">Tech Stack &amp; Tools:</strong> <span style="color:#f8fafc;font-weight:500;">Excel (Power Query), SQL, Power BI Desktop, Python (pandas, matplotlib), GitHub</span>
+  <h2 class="project-card-title">Real Estate Housing Market &amp; Price-per-SqFt Analytics</h2>
+  <p class="project-card-desc">Analyze residential property listings, neighborhood amenities, historical price movements, and days-on-market to deliver an interactive housing affordability and investor valuation dashboard.</p>
+  <div class="project-card-tools">
+    <strong>Tech Stack &amp; Tools:</strong> <span>SQL, Python (pandas, matplotlib, seaborn), Power BI Desktop, Excel (Power Query), Kaggle Housing Dataset, GitHub</span>
   </div>
 </div>
 
@@ -98,8 +167,7 @@
 <li>Analyze large datasets to identify trends, patterns, and actionable insights.</li>
 <li>Develop and maintain dashboards and reports using tools like Excel, SQL, Power BI, or Tableau.</li>
 <li>Interpret data and present findings to stakeholders in a clear and concise manner.</li>
-<li>Work closely with cross</li>
-<li>functional teams to understand business requirements and support decision</li>
+<li>Work closely with cross-functional teams to understand business requirements and support decision-making.</li>
 <li>Perform data validation, quality checks, and troubleshooting to resolve data discrepancies.</li>
 <li>Assist in designing data models and improving data collection processes.</li>
 <li>Automate repetitive data tasks and reporting processes where possible.</li>
@@ -110,12 +178,13 @@
 <section class="section" id="weeks">
   <div class="section-head">
     <div>
-      <p class="section-label">Plan · Sep 14–Dec 6, 2026</p>
+      <p class="section-label">Plan · Dec 21, 2026 – Mar 14, 2027</p>
       <h2 class="section-title">Week 1–Week 12 Tasks</h2>
     </div>
-    <div class="section-meta">Click <strong>'📋 Copy Email'</strong> to copy any week's assignment to clipboard</div>
+    <div class="section-meta">Click <strong>Copy Week Email</strong> to copy any week's formatted assignment</div>
   </div>
   <div class="week-grid" id="weekGrid" aria-label="Weekly task navigation"></div>
+  <div class="toast-status" id="pageStatus" aria-live="polite"></div>
 </section>
 
 <dialog class="modal" id="weekDialog" aria-labelledby="weekTitle" aria-describedby="weekMeta">
@@ -126,7 +195,7 @@
         <h2 class="modal-title" id="weekTitle"></h2>
       </div>
       <div class="modal-actions">
-        <button class="btn btn-primary modal-copy" type="button" id="copyBtn" aria-label="Copy week tasks to clipboard">📋 Copy Email to Clipboard</button>
+        <button class="btn btn-primary modal-copy" type="button" id="copyBtn" aria-label="Copy week tasks to clipboard">Copy Email to Clipboard</button>
         <button class="btn btn-outline modal-close" type="button" id="closeBtn" aria-label="Close modal">Close</button>
       </div>
     </div>
@@ -135,7 +204,7 @@
   </div>
 </dialog>
 
-<footer class="footer">Weekly Plan · Akhila Jangam</footer>
+<footer class="footer">Dec 2026 Cohort · Akhila Jangam · BRIDGEPOINT CAREERS LLC</footer>
 </div>
 
 <script>
@@ -143,69 +212,69 @@ const PLAN = {
   "name": "Akhila Jangam",
   "jobTitle": "Data Analyst",
   "company": "BRIDGEPOINT CAREERS LLC",
-  "projectName": "E-Commerce Customer Retention & Sales Performance Analytics",
-  "projectDescription": "Clean, validate, and analyze multi-channel retail sales data to build customer segmentation models, track monthly revenue velocity, and deliver interactive Power BI dashboards.",
-  "tools": "Excel (Power Query), SQL, Power BI Desktop, Python (pandas, matplotlib), GitHub",
+  "projectName": "Real Estate Housing Market & Price-per-SqFt Analytics",
+  "projectDescription": "Analyze residential property listings, neighborhood amenities, historical price movements, and days-on-market to deliver an interactive housing affordability and investor valuation dashboard.",
+  "tools": "SQL, Python (pandas, matplotlib, seaborn), Power BI Desktop, Excel (Power Query), Kaggle Housing Dataset, GitHub",
   "weeks": [
     {
       "week": 1,
-      "dateRange": "Sep 14\u2013Sep 20, 2026",
-      "task": "Acquire e-commerce retail dataset, inspect table relationships, and define analysis scope."
+      "dateRange": "Dec 21–Dec 27, 2026",
+      "task": "Source a public real estate listing/sales dataset, define buyer vs. investor questions, and write a comprehensive data dictionary."
     },
     {
       "week": 2,
-      "dateRange": "Sep 21\u2013Sep 27, 2026",
-      "task": "Clean and transform raw transactional data using Power Query and Python, handling missing records."
+      "dateRange": "Dec 28, 2026–Jan 3, 2027",
+      "task": "Clean raw property records in Power Query/Python: fix unit inconsistencies, outliers in lot/sqft, missing beds/baths, and duplicate listings."
     },
     {
       "week": 3,
-      "dateRange": "Sep 28\u2013Oct 4, 2026",
-      "task": "Perform exploratory data analysis on sales volume by product category, discount rate, and geography."
+      "dateRange": "Jan 4–Jan 10, 2027",
+      "task": "Perform EDA analyzing median price, price per sq.ft., and days-on-market by neighborhood, property type, and year built."
     },
     {
       "week": 4,
-      "dateRange": "Oct 5\u2013Oct 11, 2026",
-      "task": "Write advanced SQL queries to calculate customer repurchase rates, churn rates, and average basket sizes."
+      "dateRange": "Jan 11–Jan 17, 2027",
+      "task": "Write SQL queries computing rolling quarterly appreciation rates, price-to-rent ratios, and inventory turnover by zip code."
     },
     {
       "week": 5,
-      "dateRange": "Oct 12\u2013Oct 18, 2026",
-      "task": "Build customer segmentation model (RFM: Recency, Frequency, Monetary) to identify top VIP accounts."
+      "dateRange": "Jan 18–Jan 24, 2027",
+      "task": "Build a neighborhood comparison scorecard ranking areas by affordability, appreciation growth, and liquidity (fast sales)."
     },
     {
       "week": 6,
-      "dateRange": "Oct 19\u2013Oct 25, 2026",
-      "task": "Design multi-page Power BI dashboard with dynamic KPI cards, time-series forecasting, and segment slicers."
+      "dateRange": "Jan 25–Jan 31, 2027",
+      "task": "Analyze renovation/amenity premiums (garage, pool, extra bedroom, school rating proxies) using grouped comparisons and correlation plots."
     },
     {
       "week": 7,
-      "dateRange": "Oct 26\u2013Nov 1, 2026",
-      "task": "Conduct discount sensitivity analysis to evaluate profit margins across different promotional campaigns."
+      "dateRange": "Feb 1–Feb 7, 2027",
+      "task": "Build an Excel mortgage & rental-yield calculator integrated with cleaned neighborhood price averages."
     },
     {
       "week": 8,
-      "dateRange": "Nov 2\u2013Nov 8, 2026",
-      "task": "Implement automated data validation checks to identify revenue discrepancies and duplicate orders."
+      "dateRange": "Feb 8–Feb 14, 2027",
+      "task": "Create a 3-page Power BI Real Estate Market Dashboard with zip-code map visuals, trend lines, and interactive price slicers."
     },
     {
       "week": 9,
-      "dateRange": "Nov 9\u2013Nov 15, 2026",
-      "task": "Draft detailed business analysis report with data-driven recommendations for inventory and sales teams."
+      "dateRange": "Feb 15–Feb 21, 2027",
+      "task": "Validate data quality across zip codes and reconcile Power BI KPI cards directly against SQL summary queries."
     },
     {
       "week": 10,
-      "dateRange": "Nov 16\u2013Nov 22, 2026",
-      "task": "Conduct dashboard usability testing with stakeholders to refine filter interactions and visual clarity."
+      "dateRange": "Feb 22–Feb 28, 2027",
+      "task": "Draft a Market Trends & Affordability Brief spotlighting undervalued zip codes and seasonal buyer leverage windows."
     },
     {
       "week": 11,
-      "dateRange": "Nov 23\u2013Nov 29, 2026",
-      "task": "Prepare executive presentation deck summarizing findings, retention trends, and revenue opportunities."
+      "dateRange": "Mar 1–Mar 7, 2027",
+      "task": "Design an executive slide deck with visual callouts tailored for first-time buyers and residential investors."
     },
     {
       "week": 12,
-      "dateRange": "Nov 30\u2013Dec 6, 2026",
-      "task": "Organize project files, DAX measures dictionary, and documentation into a public GitHub repository."
+      "dateRange": "Mar 8–Mar 14, 2027",
+      "task": "Organize cleaned datasets, SQL files, Excel models, Power BI template, and README in a GitHub repository."
     }
   ]
 };
@@ -220,6 +289,7 @@ const modalBody = document.getElementById("modalBody");
 const weekTitle = document.getElementById("weekTitle");
 const weekMeta = document.getElementById("weekMeta");
 const modalStatus = document.getElementById("modalStatus");
+const pageStatus = document.getElementById("pageStatus");
 const copyBtn = document.getElementById("copyBtn");
 const closeBtn = document.getElementById("closeBtn");
 
@@ -229,26 +299,25 @@ let closeTimer = null;
 grid.innerHTML = (PLAN.weeks || []).map(w => `
   <div class="week-card-box">
     <div>
-      <div class="week-num" style="color:#38bdf8;">Week ${w.week}</div>
+      <div class="week-num" style="color:#10b981;">Week ${w.week}</div>
       <div class="week-sub" style="font-size:12px;color:#94a3b8;margin:4px 0 8px 0;">${escapeHtml(w.dateRange)}</div>
-      <div style="font-size:13px;color:#e2e8f0;line-height:1.4;">${escapeHtml(w.task)}</div>
+      <div class="week-card-task">${escapeHtml(w.task)}</div>
     </div>
     <div>
       <button class="btn-copy-direct" type="button" data-week-copy="${w.week}">
-        📋 Copy Week ${w.week} Email
+        Copy Week ${w.week} Email
       </button>
       <button class="btn-view-details" type="button" data-week-open="${w.week}">
-        View Details &amp; Scope →
+        View Details &amp; Scope &rarr;
       </button>
     </div>
   </div>
 `).join("");
 
-async function copyEmailForWeek(weekNum, btnElement) {
-  const w = (PLAN.weeks || []).find(x => x.week === weekNum);
-  if (!w) return;
+function buildEmailPayload(w) {
+  const subject = `Week ${w.week} Task Assignment — ${PLAN.name} (${w.dateRange})`;
   const text = [
-    `Subject: Week ${w.week} Task Assignment — ${PLAN.name} (${w.dateRange})`,
+    `Subject: ${subject}`,
     "",
     `Team Member: ${PLAN.name} (${PLAN.jobTitle})`,
     `Company: ${PLAN.company}`,
@@ -262,27 +331,66 @@ async function copyEmailForWeek(weekNum, btnElement) {
     "Project Context:",
     `${PLAN.projectDescription}`,
     "",
+    "Weekly Deliverables:",
+    "- Short weekly update (5-10 lines): completed work, findings, and next week's plan",
+    "- Work artifacts: repo link, notebooks, dashboards, docs, or screenshots",
+    "- Risks/blockers: anything blocked and what support you need",
+    "",
     "Regards,",
     "Project Lead",
     "mohan.gupta@ipeople-career.com"
   ].join("\n");
 
-  try {
+  const html = `<div style="font-family:Segoe UI,Arial,sans-serif;line-height:1.45;color:#111111;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background:#f0f5fa;padding:18px;"><tr><td align="left"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="640" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #d1d5db;"><tr><td style="background:#046bd2;color:#ffffff;padding:18px;"><div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.92;">${escapeHtml(PLAN.company)} &mdash; Dec 2026 Cohort</div><div style="font-size:20px;font-weight:800;margin-top:6px;">${escapeHtml(subject)}</div><div style="font-size:13px;opacity:.92;margin-top:6px;">${escapeHtml(PLAN.name)} &middot; ${escapeHtml(PLAN.jobTitle)}</div></td></tr><tr><td style="padding:18px;"><div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Project</div><div style="font-size:15px;font-weight:700;color:#111111;margin-top:4px;">${escapeHtml(PLAN.projectName)}</div><div style="font-size:13px;color:#334155;margin-top:6px;">${escapeHtml(PLAN.projectDescription)}</div><div style="font-size:12px;color:#64748b;margin-top:8px;"><strong>Tools:</strong> ${escapeHtml(PLAN.tools)}</div><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border:1px solid #d1d5db;margin-top:14px;"><tr><td width="6" style="background:#046bd2;font-size:0;">&nbsp;</td><td style="padding:12px 14px;"><div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Week ${w.week} Task (${escapeHtml(w.dateRange)})</div><div style="font-size:14px;color:#111111;margin-top:6px;">${escapeHtml(w.task)}</div></td></tr></table><div style="margin-top:14px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Weekly Deliverables</div><ul style="margin:6px 0 0;padding-left:18px;font-size:13px;color:#334155;"><li>Short weekly update (5-10 lines): completed work, findings, and next week's plan</li><li>Work artifacts: repo link, notebooks, dashboards, docs, or screenshots</li><li>Risks/blockers: anything blocked and what support you need</li></ul><div style="margin-top:18px;"><div style="font-size:13px;color:#64748b;">Regards,</div><div style="font-size:14px;font-weight:800;color:#111111;margin-top:4px;">Project Lead</div><div style="font-size:13px;margin-top:2px;"><a href="mailto:mohan.gupta@ipeople-career.com" style="color:#046bd2;">mohan.gupta@ipeople-career.com</a></div></div></td></tr></table></td></tr></table></div>`;
+  return { text, html };
+}
+
+async function copyRich({ text, html }) {
+  if (navigator.clipboard && typeof navigator.clipboard.write === "function" && window.ClipboardItem && html) {
+    await navigator.clipboard.write([new ClipboardItem({
+      "text/plain": new Blob([text], { type: "text/plain" }),
+      "text/html": new Blob([html], { type: "text/html" })
+    })]);
+    return;
+  }
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
     await navigator.clipboard.writeText(text);
+    return;
+  }
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0";
+  document.body.appendChild(ta);
+  ta.focus(); ta.select();
+  const ok = document.execCommand("copy");
+  document.body.removeChild(ta);
+  if (!ok) throw new Error("Copy failed");
+}
+
+async function copyEmailForWeek(weekNum, btnElement) {
+  const w = (PLAN.weeks || []).find(x => x.week === weekNum);
+  if (!w) return;
+  try {
+    await copyRich(buildEmailPayload(w));
     if (btnElement) {
-      const originalText = btnElement.innerHTML;
-      btnElement.innerHTML = "✅ Copied to Clipboard!";
+      const originalText = btnElement.textContent;
+      btnElement.textContent = "Copied!";
       btnElement.style.background = "#059669";
       btnElement.style.borderColor = "#10b981";
       setTimeout(() => {
-        btnElement.innerHTML = originalText;
+        btnElement.textContent = originalText;
         btnElement.style.background = "";
         btnElement.style.borderColor = "";
       }, 2000);
     }
-    if (modalStatus) modalStatus.textContent = `✅ Copied Week ${w.week} email to clipboard!`;
+    const msg = `Copied Week ${w.week} email for ${PLAN.name} to clipboard.`;
+    if (modalStatus) modalStatus.textContent = msg;
+    if (pageStatus) pageStatus.textContent = msg;
   } catch (err) {
-    if (modalStatus) modalStatus.textContent = "Copy failed. Please copy manually.";
+    const msg = "Copy failed. Please copy manually.";
+    if (modalStatus) modalStatus.textContent = msg;
+    if (pageStatus) pageStatus.textContent = msg;
   }
 }
 
@@ -305,8 +413,8 @@ function buildModal(w) {
     </section>
     <section class="modal-section">
       <p class="section-label">Week ${w.week} Focus (${escapeHtml(w.dateRange)})</p>
-      <h3 class="modal-h3">${escapeHtml(w.task)}</h3>
-      <p class="modal-p" style="margin-top:8px;">Click the top <strong>'📋 Copy Email to Clipboard'</strong> button to copy this week's email template.</p>
+      <h3 class="modal-h3" style="line-height:1.4;">${escapeHtml(w.task)}</h3>
+      <p class="modal-p" style="margin-top:10px;">Use <strong>Copy Email to Clipboard</strong> above to copy a formatted plain-text + HTML email template.</p>
     </section>
   `;
 }
@@ -316,7 +424,7 @@ function openModal(weekNum) {
   if (!w) return;
   activeWeek = w;
   modalStatus.textContent = "";
-  weekMeta.textContent = `${escapeHtml(PLAN.name)} · Week ${w.week} (${escapeHtml(w.dateRange)})`;
+  weekMeta.textContent = `${PLAN.name} · Week ${w.week} (${w.dateRange})`;
   weekTitle.textContent = `Week ${w.week} Task Assignment`;
   modalBody.innerHTML = buildModal(w);
   if (typeof dialog.showModal === "function") {
@@ -341,15 +449,12 @@ function closeModal() {
 grid.addEventListener("click", e => {
   const copyBtnEl = e.target.closest("[data-week-copy]");
   if (copyBtnEl) {
-    const wNum = Number(copyBtnEl.getAttribute("data-week-copy"));
-    copyEmailForWeek(wNum, copyBtnEl);
+    copyEmailForWeek(Number(copyBtnEl.getAttribute("data-week-copy")), copyBtnEl);
     return;
   }
   const openBtnEl = e.target.closest("[data-week-open]");
   if (openBtnEl) {
-    const wNum = Number(openBtnEl.getAttribute("data-week-open"));
-    openModal(wNum);
-    return;
+    openModal(Number(openBtnEl.getAttribute("data-week-open")));
   }
 });
 

@@ -3,9 +3,62 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Praveen Kumar Borra</title>
+<title>Praveen Kumar Borra — Dec 2026 Project Plan</title>
 <link rel="stylesheet" href="../styles.css" />
 <style>
+.project-card-banner {
+  background: linear-gradient(135deg, rgba(14,165,233,0.12), rgba(4,107,210,0.10));
+  border: 1px solid rgba(56,189,248,0.35);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+.project-card-eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #38bdf8;
+  font-weight: 800;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.project-card-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #38bdf8;
+}
+.project-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 10px 0;
+  line-height: 1.3;
+}
+.project-card-desc {
+  font-size: 14px;
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+.project-card-tools {
+  font-size: 13px;
+  color: #94a3b8;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.10);
+}
+.project-card-tools strong {
+  color: #38bdf8;
+  font-weight: 700;
+}
+.project-card-tools span {
+  color: #f8fafc;
+  font-weight: 500;
+}
 .week-card-box {
   grid-column: span 3;
   background: var(--canvas-elevated);
@@ -14,34 +67,43 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border-radius: 8px;
-  transition: transform 0.15s, border-color 0.15s;
+  border-radius: 12px;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .week-card-box:hover {
-  border-color: rgba(56,189,248,0.4);
+  transform: translateY(-2px);
+  border-color: rgba(56,189,248,0.35);
+  box-shadow: var(--shadow-2);
 }
 @media (max-width:1100px){.week-card-box{grid-column:span 4}}
 @media (max-width:800px){.week-card-box{grid-column:span 6}}
 @media (max-width:520px){.week-card-box{grid-column:span 12}}
+.week-card-task {
+  font-size: 13px;
+  color: #e2e8f0;
+  line-height: 1.45;
+  margin-top: 8px;
+}
 .btn-copy-direct {
   background: #0284c7;
   color: #ffffff;
   border: 1px solid #38bdf8;
-  padding: 8px 14px;
+  padding: 9px 14px;
   font-size: 12px;
   font-weight: 700;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
   width: 100%;
-  margin-top: 12px;
-  transition: all 0.2s;
+  margin-top: 14px;
+  transition: background 0.15s ease, transform 0.12s ease;
 }
 .btn-copy-direct:hover {
   background: #0369a1;
+  transform: translateY(-1px);
 }
 .btn-view-details {
   background: transparent;
@@ -50,15 +112,21 @@
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.6px;
   cursor: pointer;
-  padding: 6px 0 0 0;
+  padding: 8px 0 0 0;
   text-align: center;
   width: 100%;
 }
 .btn-view-details:hover {
   color: #f8fafc;
   text-decoration: underline;
+}
+.toast-status {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #34d399;
+  min-height: 20px;
 }
 </style>
 </head>
@@ -68,41 +136,39 @@
 <div class="brand">
 <div class="brand-mark"></div>
 <a class="brand-title" href="../home.html">Back to Home</a>
+<div class="brand-sub">Dec 2026 Cohort</div>
 </div>
-<a class="btn btn-outline" href="../home.html">Home</a>
+<a class="btn btn-outline" href="../home.html" style="height:40px;padding:10px 20px;font-size:13px;">Home</a>
 </div>
 </div>
 <div class="wrap">
 <section class="profile-hero">
 <h1>Praveen Kumar Borra</h1>
-<p class="title">.Net full stack developer</p>
-<div class="badge"><span class="dot"></span>IPEOPLE CAREER LLC</div>
+<p class="title">.NET Full Stack Developer</p>
+<div class="badge"><span class="dot" style="background:#38bdf8;"></span>IPEOPLE CAREER LLC</div>
 </section>
 
-<section class="content" style="margin-bottom:24px;">
-<div style="background:linear-gradient(135deg,rgba(14,165,233,0.12),rgba(99,102,241,0.10));border:1px solid rgba(56,189,248,0.35);border-radius:12px;padding:24px;margin-bottom:24px;box-shadow:0 4px 20px rgba(0,0,0,0.35);">
-  <div style="font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#38bdf8;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:6px;">
-    <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#38bdf8;"></span>
-    Sample 3-Month Project · Starting Sep 14, 2026
+<section class="content" style="padding-bottom:24px;">
+<div class="project-card-banner">
+  <div class="project-card-eyebrow">
+    <span class="project-card-dot"></span>
+    12-Week Project · Dec 21, 2026 – Mar 14, 2027
   </div>
-  <h2 style="font-size:22px;font-weight:700;color:#ffffff;margin:0 0 10px 0;line-height:1.3;">Enterprise Inventory &amp; Order Processing Portal (.NET Core &amp; Angular)</h2>
-  <p style="font-size:14px;color:#e2e8f0;line-height:1.6;margin:0 0 16px 0;">Build a modern full-stack web application for inventory management, real-time order processing, and supplier invoicing using ASP.NET Core Web API and SQL Server.</p>
-  <div style="font-size:13px;color:#94a3b8;padding-top:14px;border-top:1px solid rgba(255,255,255,0.1);">
-    <strong style="color:#38bdf8;font-weight:700;">Tech Stack &amp; Tools:</strong> <span style="color:#f8fafc;font-weight:500;">C#, ASP.NET Core, SQL Server, Entity Framework Core, Angular / TypeScript, Bootstrap, GitHub</span>
+  <h2 class="project-card-title">Patient Scheduling &amp; Clinic Billing Management System (.NET Core)</h2>
+  <p class="project-card-desc">Architect and deliver a full-stack healthcare administration app with ASP.NET Core Web API, Entity Framework Core, SQL Server, and Angular/React for appointments, provider calendars, and patient invoicing.</p>
+  <div class="project-card-tools">
+    <strong>Tech Stack &amp; Tools:</strong> <span>C#, ASP.NET Core 8, Entity Framework Core, SQL Server, Angular / React (TypeScript), xUnit, Docker, GitHub</span>
   </div>
 </div>
 
 <h2>Roles &amp; Responsibilities</h2>
 <ul class="list">
-<li>Develop and maintain web applications using .NET technologies such as ASP.NET</li>
-<li>and .NET Core.</li>
-<li>Design and implement front-end components using HTML, CSS, JavaScript, and</li>
-<li>frameworks like Angular or React.</li>
+<li>Develop and maintain web applications using .NET technologies such as ASP.NET and .NET Core.</li>
+<li>Design and implement front-end components using HTML, CSS, JavaScript, and frameworks like Angular or React.</li>
 <li>Build and maintain RESTful APIs and backend services using C#.</li>
 <li>Develop and manage databases, queries, and stored procedures using SQL Server.</li>
-<li>Collaborate with UI/UX designers, QA teams, and product managers to deliver highquality applications.</li>
-<li>Ensure application performance, scalability, and security across the full technology</li>
-<li>stack.</li>
+<li>Collaborate with UI/UX designers, QA teams, and product managers to deliver high-quality applications.</li>
+<li>Ensure application performance, scalability, and security across the full technology stack.</li>
 <li>Perform testing, debugging, and troubleshooting to resolve software issues.</li>
 <li>Use version control systems like Git for code management and collaboration.</li>
 </ul>
@@ -111,12 +177,13 @@
 <section class="section" id="weeks">
   <div class="section-head">
     <div>
-      <p class="section-label">Plan · Sep 14–Dec 6, 2026</p>
+      <p class="section-label">Plan · Dec 21, 2026 – Mar 14, 2027</p>
       <h2 class="section-title">Week 1–Week 12 Tasks</h2>
     </div>
-    <div class="section-meta">Click <strong>'📋 Copy Email'</strong> to copy any week's assignment to clipboard</div>
+    <div class="section-meta">Click <strong>Copy Week Email</strong> to copy any week's formatted assignment</div>
   </div>
   <div class="week-grid" id="weekGrid" aria-label="Weekly task navigation"></div>
+  <div class="toast-status" id="pageStatus" aria-live="polite"></div>
 </section>
 
 <dialog class="modal" id="weekDialog" aria-labelledby="weekTitle" aria-describedby="weekMeta">
@@ -127,7 +194,7 @@
         <h2 class="modal-title" id="weekTitle"></h2>
       </div>
       <div class="modal-actions">
-        <button class="btn btn-primary modal-copy" type="button" id="copyBtn" aria-label="Copy week tasks to clipboard">📋 Copy Email to Clipboard</button>
+        <button class="btn btn-primary modal-copy" type="button" id="copyBtn" aria-label="Copy week tasks to clipboard">Copy Email to Clipboard</button>
         <button class="btn btn-outline modal-close" type="button" id="closeBtn" aria-label="Close modal">Close</button>
       </div>
     </div>
@@ -136,77 +203,77 @@
   </div>
 </dialog>
 
-<footer class="footer">Weekly Plan · Praveen Kumar Borra</footer>
+<footer class="footer">Dec 2026 Cohort · Praveen Kumar Borra · IPEOPLE CAREER LLC</footer>
 </div>
 
 <script>
 const PLAN = {
   "name": "Praveen Kumar Borra",
-  "jobTitle": ".Net full stack developer",
+  "jobTitle": ".NET Full Stack Developer",
   "company": "IPEOPLE CAREER LLC",
-  "projectName": "Enterprise Inventory & Order Processing Portal (.NET Core & Angular)",
-  "projectDescription": "Build a modern full-stack web application for inventory management, real-time order processing, and supplier invoicing using ASP.NET Core Web API and SQL Server.",
-  "tools": "C#, ASP.NET Core, SQL Server, Entity Framework Core, Angular / TypeScript, Bootstrap, GitHub",
+  "projectName": "Patient Scheduling & Clinic Billing Management System (.NET Core)",
+  "projectDescription": "Architect and deliver a full-stack healthcare administration app with ASP.NET Core Web API, Entity Framework Core, SQL Server, and Angular/React for appointments, provider calendars, and patient invoicing.",
+  "tools": "C#, ASP.NET Core 8, Entity Framework Core, SQL Server, Angular / React (TypeScript), xUnit, Docker, GitHub",
   "weeks": [
     {
       "week": 1,
-      "dateRange": "Sep 14\u2013Sep 20, 2026",
-      "task": "Gather business requirements, design software architecture, and create entity relationship diagrams (ERD)."
+      "dateRange": "Dec 21–Dec 27, 2026",
+      "task": "Define clinic workflow requirements, user roles (Admin, Doctor, Front Desk, Patient), and ERD for appointments, providers, and invoices."
     },
     {
       "week": 2,
-      "dateRange": "Sep 21\u2013Sep 27, 2026",
-      "task": "Set up ASP.NET Core Web API project with clean architecture (Controller, Service, Repository layers)."
+      "dateRange": "Dec 28, 2026–Jan 3, 2027",
+      "task": "Scaffold ASP.NET Core Web API using clean layered architecture (API, Application, Domain, Infrastructure) and Serilog logging."
     },
     {
       "week": 3,
-      "dateRange": "Sep 28\u2013Oct 4, 2026",
-      "task": "Configure Entity Framework Core Code-First migrations and seed initial product and category data in SQL Server."
+      "dateRange": "Jan 4–Jan 10, 2027",
+      "task": "Implement EF Core Code-First entities, relationships, indexes, and SQL Server migrations with realistic seeded clinic data."
     },
     {
       "week": 4,
-      "dateRange": "Oct 5\u2013Oct 11, 2026",
-      "task": "Build RESTful API endpoints for inventory stock adjustments, purchase orders, and supplier catalogs."
+      "dateRange": "Jan 11–Jan 17, 2027",
+      "task": "Build authentication and role-based authorization using ASP.NET Identity and JWT access/refresh tokens."
     },
     {
       "week": 5,
-      "dateRange": "Oct 12\u2013Oct 18, 2026",
-      "task": "Implement repository pattern, dependency injection, and centralized exception handling middleware."
+      "dateRange": "Jan 18–Jan 24, 2027",
+      "task": "Develop REST endpoints for provider availability schedules, conflict-checked appointment booking, check-in, and cancellation."
     },
     {
       "week": 6,
-      "dateRange": "Oct 19\u2013Oct 25, 2026",
-      "task": "Develop responsive front-end user interface using Angular/TypeScript with data tables and modal forms."
+      "dateRange": "Jan 25–Jan 31, 2027",
+      "task": "Create billing and invoicing APIs with line items, insurance copay calculation, payment status tracking, and PDF receipt generation."
     },
     {
       "week": 7,
-      "dateRange": "Oct 26\u2013Nov 1, 2026",
-      "task": "Implement JWT authentication and role-based permissions (Admin, Warehouse Manager, Staff)."
+      "dateRange": "Feb 1–Feb 7, 2027",
+      "task": "Build the Angular/React frontend with provider calendar view, appointment booking modal, patient directory, and billing table."
     },
     {
       "week": 8,
-      "dateRange": "Nov 2\u2013Nov 8, 2026",
-      "task": "Write stored procedures and optimized LINQ queries for high-volume sales order reporting."
+      "dateRange": "Feb 8–Feb 14, 2027",
+      "task": "Write optimized SQL Server stored procedures and LINQ projections for daily clinic revenue, no-show rates, and provider utilization."
     },
     {
       "week": 9,
-      "dateRange": "Nov 9\u2013Nov 15, 2026",
-      "task": "Write unit tests with xUnit / Moq covering business logic in order calculation services."
+      "dateRange": "Feb 15–Feb 21, 2027",
+      "task": "Implement FluentValidation rules, global ProblemDetails error handling, and response caching on lookup endpoints."
     },
     {
       "week": 10,
-      "dateRange": "Nov 16\u2013Nov 22, 2026",
-      "task": "Perform cross-browser UI testing, form validation testing, and API load testing."
+      "dateRange": "Feb 22–Feb 28, 2027",
+      "task": "Write xUnit + Moq tests covering double-booking prevention, invoice calculations, and role authorization policies."
     },
     {
       "week": 11,
-      "dateRange": "Nov 23\u2013Nov 29, 2026",
-      "task": "Draft complete API documentation, database schema diagrams, and developer setup instructions."
+      "dateRange": "Mar 1–Mar 7, 2027",
+      "task": "Perform UI responsiveness checks, accessibility review, and API integration testing with Postman/Swagger."
     },
     {
       "week": 12,
-      "dateRange": "Nov 30\u2013Dec 6, 2026",
-      "task": "Finalize build pipeline, publish release package, and commit complete solution to GitHub."
+      "dateRange": "Mar 8–Mar 14, 2027",
+      "task": "Containerize API + SQL Server with Docker Compose, write comprehensive README and API docs, and push solution to GitHub."
     }
   ]
 };
@@ -221,6 +288,7 @@ const modalBody = document.getElementById("modalBody");
 const weekTitle = document.getElementById("weekTitle");
 const weekMeta = document.getElementById("weekMeta");
 const modalStatus = document.getElementById("modalStatus");
+const pageStatus = document.getElementById("pageStatus");
 const copyBtn = document.getElementById("copyBtn");
 const closeBtn = document.getElementById("closeBtn");
 
@@ -232,24 +300,23 @@ grid.innerHTML = (PLAN.weeks || []).map(w => `
     <div>
       <div class="week-num" style="color:#38bdf8;">Week ${w.week}</div>
       <div class="week-sub" style="font-size:12px;color:#94a3b8;margin:4px 0 8px 0;">${escapeHtml(w.dateRange)}</div>
-      <div style="font-size:13px;color:#e2e8f0;line-height:1.4;">${escapeHtml(w.task)}</div>
+      <div class="week-card-task">${escapeHtml(w.task)}</div>
     </div>
     <div>
       <button class="btn-copy-direct" type="button" data-week-copy="${w.week}">
-        📋 Copy Week ${w.week} Email
+        Copy Week ${w.week} Email
       </button>
       <button class="btn-view-details" type="button" data-week-open="${w.week}">
-        View Details &amp; Scope →
+        View Details &amp; Scope &rarr;
       </button>
     </div>
   </div>
 `).join("");
 
-async function copyEmailForWeek(weekNum, btnElement) {
-  const w = (PLAN.weeks || []).find(x => x.week === weekNum);
-  if (!w) return;
+function buildEmailPayload(w) {
+  const subject = `Week ${w.week} Task Assignment — ${PLAN.name} (${w.dateRange})`;
   const text = [
-    `Subject: Week ${w.week} Task Assignment — ${PLAN.name} (${w.dateRange})`,
+    `Subject: ${subject}`,
     "",
     `Team Member: ${PLAN.name} (${PLAN.jobTitle})`,
     `Company: ${PLAN.company}`,
@@ -263,27 +330,66 @@ async function copyEmailForWeek(weekNum, btnElement) {
     "Project Context:",
     `${PLAN.projectDescription}`,
     "",
+    "Weekly Deliverables:",
+    "- Short weekly update (5-10 lines): completed work, findings, and next week's plan",
+    "- Work artifacts: repo link, notebooks, dashboards, docs, or screenshots",
+    "- Risks/blockers: anything blocked and what support you need",
+    "",
     "Regards,",
     "Project Lead",
     "mohan.gupta@ipeople-career.com"
   ].join("\n");
 
-  try {
+  const html = `<div style="font-family:Segoe UI,Arial,sans-serif;line-height:1.45;color:#111111;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background:#f0f5fa;padding:18px;"><tr><td align="left"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="640" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #d1d5db;"><tr><td style="background:#046bd2;color:#ffffff;padding:18px;"><div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.92;">${escapeHtml(PLAN.company)} &mdash; Dec 2026 Cohort</div><div style="font-size:20px;font-weight:800;margin-top:6px;">${escapeHtml(subject)}</div><div style="font-size:13px;opacity:.92;margin-top:6px;">${escapeHtml(PLAN.name)} &middot; ${escapeHtml(PLAN.jobTitle)}</div></td></tr><tr><td style="padding:18px;"><div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Project</div><div style="font-size:15px;font-weight:700;color:#111111;margin-top:4px;">${escapeHtml(PLAN.projectName)}</div><div style="font-size:13px;color:#334155;margin-top:6px;">${escapeHtml(PLAN.projectDescription)}</div><div style="font-size:12px;color:#64748b;margin-top:8px;"><strong>Tools:</strong> ${escapeHtml(PLAN.tools)}</div><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border:1px solid #d1d5db;margin-top:14px;"><tr><td width="6" style="background:#046bd2;font-size:0;">&nbsp;</td><td style="padding:12px 14px;"><div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Week ${w.week} Task (${escapeHtml(w.dateRange)})</div><div style="font-size:14px;color:#111111;margin-top:6px;">${escapeHtml(w.task)}</div></td></tr></table><div style="margin-top:14px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Weekly Deliverables</div><ul style="margin:6px 0 0;padding-left:18px;font-size:13px;color:#334155;"><li>Short weekly update (5-10 lines): completed work, findings, and next week's plan</li><li>Work artifacts: repo link, notebooks, dashboards, docs, or screenshots</li><li>Risks/blockers: anything blocked and what support you need</li></ul><div style="margin-top:18px;"><div style="font-size:13px;color:#64748b;">Regards,</div><div style="font-size:14px;font-weight:800;color:#111111;margin-top:4px;">Project Lead</div><div style="font-size:13px;margin-top:2px;"><a href="mailto:mohan.gupta@ipeople-career.com" style="color:#046bd2;">mohan.gupta@ipeople-career.com</a></div></div></td></tr></table></td></tr></table></div>`;
+  return { text, html };
+}
+
+async function copyRich({ text, html }) {
+  if (navigator.clipboard && typeof navigator.clipboard.write === "function" && window.ClipboardItem && html) {
+    await navigator.clipboard.write([new ClipboardItem({
+      "text/plain": new Blob([text], { type: "text/plain" }),
+      "text/html": new Blob([html], { type: "text/html" })
+    })]);
+    return;
+  }
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
     await navigator.clipboard.writeText(text);
+    return;
+  }
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0";
+  document.body.appendChild(ta);
+  ta.focus(); ta.select();
+  const ok = document.execCommand("copy");
+  document.body.removeChild(ta);
+  if (!ok) throw new Error("Copy failed");
+}
+
+async function copyEmailForWeek(weekNum, btnElement) {
+  const w = (PLAN.weeks || []).find(x => x.week === weekNum);
+  if (!w) return;
+  try {
+    await copyRich(buildEmailPayload(w));
     if (btnElement) {
-      const originalText = btnElement.innerHTML;
-      btnElement.innerHTML = "✅ Copied to Clipboard!";
+      const originalText = btnElement.textContent;
+      btnElement.textContent = "Copied!";
       btnElement.style.background = "#059669";
       btnElement.style.borderColor = "#10b981";
       setTimeout(() => {
-        btnElement.innerHTML = originalText;
+        btnElement.textContent = originalText;
         btnElement.style.background = "";
         btnElement.style.borderColor = "";
       }, 2000);
     }
-    if (modalStatus) modalStatus.textContent = `✅ Copied Week ${w.week} email to clipboard!`;
+    const msg = `Copied Week ${w.week} email for ${PLAN.name} to clipboard.`;
+    if (modalStatus) modalStatus.textContent = msg;
+    if (pageStatus) pageStatus.textContent = msg;
   } catch (err) {
-    if (modalStatus) modalStatus.textContent = "Copy failed. Please copy manually.";
+    const msg = "Copy failed. Please copy manually.";
+    if (modalStatus) modalStatus.textContent = msg;
+    if (pageStatus) pageStatus.textContent = msg;
   }
 }
 
@@ -306,8 +412,8 @@ function buildModal(w) {
     </section>
     <section class="modal-section">
       <p class="section-label">Week ${w.week} Focus (${escapeHtml(w.dateRange)})</p>
-      <h3 class="modal-h3">${escapeHtml(w.task)}</h3>
-      <p class="modal-p" style="margin-top:8px;">Click the top <strong>'📋 Copy Email to Clipboard'</strong> button to copy this week's email template.</p>
+      <h3 class="modal-h3" style="line-height:1.4;">${escapeHtml(w.task)}</h3>
+      <p class="modal-p" style="margin-top:10px;">Use <strong>Copy Email to Clipboard</strong> above to copy a formatted plain-text + HTML email template.</p>
     </section>
   `;
 }
@@ -317,7 +423,7 @@ function openModal(weekNum) {
   if (!w) return;
   activeWeek = w;
   modalStatus.textContent = "";
-  weekMeta.textContent = `${escapeHtml(PLAN.name)} · Week ${w.week} (${escapeHtml(w.dateRange)})`;
+  weekMeta.textContent = `${PLAN.name} · Week ${w.week} (${w.dateRange})`;
   weekTitle.textContent = `Week ${w.week} Task Assignment`;
   modalBody.innerHTML = buildModal(w);
   if (typeof dialog.showModal === "function") {
@@ -342,15 +448,12 @@ function closeModal() {
 grid.addEventListener("click", e => {
   const copyBtnEl = e.target.closest("[data-week-copy]");
   if (copyBtnEl) {
-    const wNum = Number(copyBtnEl.getAttribute("data-week-copy"));
-    copyEmailForWeek(wNum, copyBtnEl);
+    copyEmailForWeek(Number(copyBtnEl.getAttribute("data-week-copy")), copyBtnEl);
     return;
   }
   const openBtnEl = e.target.closest("[data-week-open]");
   if (openBtnEl) {
-    const wNum = Number(openBtnEl.getAttribute("data-week-open"));
-    openModal(wNum);
-    return;
+    openModal(Number(openBtnEl.getAttribute("data-week-open")));
   }
 });
 

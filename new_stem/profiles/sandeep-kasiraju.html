@@ -3,9 +3,62 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Sandeep Kasiraju</title>
+<title>Sandeep Kasiraju — Dec 2026 Project Plan</title>
 <link rel="stylesheet" href="../styles.css" />
 <style>
+.project-card-banner {
+  background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(4,107,210,0.10));
+  border: 1px solid rgba(16,185,129,0.35);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+.project-card-eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #10b981;
+  font-weight: 800;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.project-card-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+}
+.project-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 10px 0;
+  line-height: 1.3;
+}
+.project-card-desc {
+  font-size: 14px;
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+.project-card-tools {
+  font-size: 13px;
+  color: #94a3b8;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.10);
+}
+.project-card-tools strong {
+  color: #10b981;
+  font-weight: 700;
+}
+.project-card-tools span {
+  color: #f8fafc;
+  font-weight: 500;
+}
 .week-card-box {
   grid-column: span 3;
   background: var(--canvas-elevated);
@@ -14,34 +67,43 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border-radius: 8px;
-  transition: transform 0.15s, border-color 0.15s;
+  border-radius: 12px;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .week-card-box:hover {
-  border-color: rgba(56,189,248,0.4);
+  transform: translateY(-2px);
+  border-color: rgba(16,185,129,0.35);
+  box-shadow: var(--shadow-2);
 }
 @media (max-width:1100px){.week-card-box{grid-column:span 4}}
 @media (max-width:800px){.week-card-box{grid-column:span 6}}
 @media (max-width:520px){.week-card-box{grid-column:span 12}}
+.week-card-task {
+  font-size: 13px;
+  color: #e2e8f0;
+  line-height: 1.45;
+  margin-top: 8px;
+}
 .btn-copy-direct {
   background: #0284c7;
   color: #ffffff;
   border: 1px solid #38bdf8;
-  padding: 8px 14px;
+  padding: 9px 14px;
   font-size: 12px;
   font-weight: 700;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
   width: 100%;
-  margin-top: 12px;
-  transition: all 0.2s;
+  margin-top: 14px;
+  transition: background 0.15s ease, transform 0.12s ease;
 }
 .btn-copy-direct:hover {
   background: #0369a1;
+  transform: translateY(-1px);
 }
 .btn-view-details {
   background: transparent;
@@ -50,15 +112,21 @@
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.6px;
   cursor: pointer;
-  padding: 6px 0 0 0;
+  padding: 8px 0 0 0;
   text-align: center;
   width: 100%;
 }
 .btn-view-details:hover {
   color: #f8fafc;
   text-decoration: underline;
+}
+.toast-status {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #34d399;
+  min-height: 20px;
 }
 </style>
 </head>
@@ -68,27 +136,28 @@
 <div class="brand">
 <div class="brand-mark"></div>
 <a class="brand-title" href="../home.html">Back to Home</a>
+<div class="brand-sub">Dec 2026 Cohort</div>
 </div>
-<a class="btn btn-outline" href="../home.html">Home</a>
+<a class="btn btn-outline" href="../home.html" style="height:40px;padding:10px 20px;font-size:13px;">Home</a>
 </div>
 </div>
 <div class="wrap">
 <section class="profile-hero">
 <h1>Sandeep Kasiraju</h1>
 <p class="title">Data Scientist</p>
-<div class="badge"><span class="dot"></span>BRIDGEPOINT CAREERS LLC</div>
+<div class="badge"><span class="dot" style="background:#10b981;"></span>BRIDGEPOINT CAREERS LLC</div>
 </section>
 
-<section class="content" style="margin-bottom:24px;">
-<div style="background:linear-gradient(135deg,rgba(14,165,233,0.12),rgba(99,102,241,0.10));border:1px solid rgba(56,189,248,0.35);border-radius:12px;padding:24px;margin-bottom:24px;box-shadow:0 4px 20px rgba(0,0,0,0.35);">
-  <div style="font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#38bdf8;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:6px;">
-    <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#38bdf8;"></span>
-    Sample 3-Month Project · Nov 2, 2026 – Jan 24, 2027
+<section class="content" style="padding-bottom:24px;">
+<div class="project-card-banner">
+  <div class="project-card-eyebrow">
+    <span class="project-card-dot"></span>
+    12-Week Project · Dec 21, 2026 – Mar 14, 2027
   </div>
-  <h2 style="font-size:22px;font-weight:700;color:#ffffff;margin:0 0 10px 0;line-height:1.3;">Predictive Customer Purchase &amp; Sales Revenue Forecasting Engine</h2>
-  <p style="font-size:14px;color:#e2e8f0;line-height:1.6;margin:0 0 16px 0;">Develop a machine learning prediction pipeline using Python and scikit-learn. Perform EDA, feature engineering, train classification and regression models to predict customer purchase intent, and deploy an interactive Streamlit web app.</p>
-  <div style="font-size:13px;color:#94a3b8;padding-top:14px;border-top:1px solid rgba(255,255,255,0.1);">
-    <strong style="color:#38bdf8;font-weight:700;">Tech Stack &amp; Tools:</strong> <span style="color:#f8fafc;font-weight:500;">Python (pandas, scikit-learn, matplotlib, seaborn), Jupyter Notebook, Streamlit, GitHub</span>
+  <h2 class="project-card-title">Predictive Maintenance &amp; Industrial Sensor Anomaly Detection</h2>
+  <p class="project-card-desc">Develop an end-to-end machine learning pipeline on multivariate equipment telemetry to detect early anomalies, predict remaining useful life / failure risk, explain alerts with SHAP, and serve predictions via Streamlit.</p>
+  <div class="project-card-tools">
+    <strong>Tech Stack &amp; Tools:</strong> <span>Python (pandas, scikit-learn, XGBoost, SHAP, Streamlit), Jupyter Notebook, Kaggle AI4I / NASA CMAPSS Dataset, Docker, GitHub</span>
   </div>
 </div>
 
@@ -109,12 +178,13 @@
 <section class="section" id="weeks">
   <div class="section-head">
     <div>
-      <p class="section-label">Plan · Nov 2, 2026 – Jan 24, 2027</p>
+      <p class="section-label">Plan · Dec 21, 2026 – Mar 14, 2027</p>
       <h2 class="section-title">Week 1–Week 12 Tasks</h2>
     </div>
-    <div class="section-meta">Click <strong>'📋 Copy Email'</strong> to copy any week's assignment to clipboard</div>
+    <div class="section-meta">Click <strong>Copy Week Email</strong> to copy any week's formatted assignment</div>
   </div>
   <div class="week-grid" id="weekGrid" aria-label="Weekly task navigation"></div>
+  <div class="toast-status" id="pageStatus" aria-live="polite"></div>
 </section>
 
 <dialog class="modal" id="weekDialog" aria-labelledby="weekTitle" aria-describedby="weekMeta">
@@ -125,7 +195,7 @@
         <h2 class="modal-title" id="weekTitle"></h2>
       </div>
       <div class="modal-actions">
-        <button class="btn btn-primary modal-copy" type="button" id="copyBtn" aria-label="Copy week tasks to clipboard">📋 Copy Email to Clipboard</button>
+        <button class="btn btn-primary modal-copy" type="button" id="copyBtn" aria-label="Copy week tasks to clipboard">Copy Email to Clipboard</button>
         <button class="btn btn-outline modal-close" type="button" id="closeBtn" aria-label="Close modal">Close</button>
       </div>
     </div>
@@ -134,7 +204,7 @@
   </div>
 </dialog>
 
-<footer class="footer">Weekly Plan · Sandeep Kasiraju</footer>
+<footer class="footer">Dec 2026 Cohort · Sandeep Kasiraju · BRIDGEPOINT CAREERS LLC</footer>
 </div>
 
 <script>
@@ -142,69 +212,69 @@ const PLAN = {
   "name": "Sandeep Kasiraju",
   "jobTitle": "Data Scientist",
   "company": "BRIDGEPOINT CAREERS LLC",
-  "projectName": "Predictive Customer Purchase & Sales Revenue Forecasting Engine",
-  "projectDescription": "Develop a machine learning prediction pipeline using Python and scikit-learn. Perform EDA, feature engineering, train classification and regression models to predict customer purchase intent, and deploy an interactive Streamlit web app.",
-  "tools": "Python (pandas, scikit-learn, matplotlib, seaborn), Jupyter Notebook, Streamlit, GitHub",
+  "projectName": "Predictive Maintenance & Industrial Sensor Anomaly Detection",
+  "projectDescription": "Develop an end-to-end machine learning pipeline on multivariate equipment telemetry to detect early anomalies, predict remaining useful life / failure risk, explain alerts with SHAP, and serve predictions via Streamlit.",
+  "tools": "Python (pandas, scikit-learn, XGBoost, SHAP, Streamlit), Jupyter Notebook, Kaggle AI4I / NASA CMAPSS Dataset, Docker, GitHub",
   "weeks": [
     {
       "week": 1,
-      "dateRange": "Nov 2\u2013Nov 8, 2026",
-      "task": "Environment Setup & Data Acquisition \u2014 Set up Python virtual environment with Jupyter, pandas, and scikit-learn; download Kaggle Online Shoppers Purchasing Intention dataset and verify summary stats."
+      "dateRange": "Dec 21–Dec 27, 2026",
+      "task": "Set up Python environment and download a public predictive maintenance sensor dataset (e.g., AI4I 2020 or NASA CMAPSS); write data dictionary."
     },
     {
       "week": 2,
-      "dateRange": "Nov 9\u2013Nov 15, 2026",
-      "task": "Data Cleaning & Preprocessing \u2014 Clean dataset: check for null values, encode categorical variables (Month, VisitorType, Weekend) using LabelEncoder/OneHotEncoder, and document schema."
+      "dateRange": "Dec 28, 2026–Jan 3, 2027",
+      "task": "Audit sensor streams for missing values, stuck sensors, extreme noise, class imbalance, and unit consistency."
     },
     {
       "week": 3,
-      "dateRange": "Nov 16\u2013Nov 22, 2026",
-      "task": "Exploratory Data Analysis (EDA) \u2014 Create exploratory seaborn charts: correlation matrix heatmap, bounce rate vs. exit rate scatter plot, and purchase rate breakdown by visitor type."
+      "dateRange": "Jan 4–Jan 10, 2027",
+      "task": "Perform EDA examining temperature, torque, vibration/RPM distributions across healthy vs. failing machine cycles."
     },
     {
       "week": 4,
-      "dateRange": "Nov 23\u2013Nov 29, 2026",
-      "task": "Feature Engineering & Scaling \u2014 Create derived features (e.g., total session duration, page value ratios), split dataset into 80% train and 20% test sets, and scale numerical features with StandardScaler."
+      "dateRange": "Jan 11–Jan 17, 2027",
+      "task": "Engineer rolling statistics (mean, std, min/max, rate-of-change deltas) and interaction features while preventing future data leakage."
     },
     {
       "week": 5,
-      "dateRange": "Nov 30\u2013Dec 6, 2026",
-      "task": "Baseline Model Training \u2014 Train a baseline Logistic Regression model to predict customer purchase intent (Revenue = True/False); calculate initial accuracy, precision, and confusion matrix."
+      "dateRange": "Jan 18–Jan 24, 2027",
+      "task": "Design proper grouped/time-based train/validation/test splits so observations from the same machine cycle do not leak across splits."
     },
     {
       "week": 6,
-      "dateRange": "Dec 7\u2013Dec 13, 2026",
-      "task": "Advanced Machine Learning Models \u2014 Train Random Forest and Gradient Boosting (or XGBoost) classifiers; evaluate precision, recall, F1-score, and ROC-AUC curve on the test dataset."
+      "dateRange": "Jan 25–Jan 31, 2027",
+      "task": "Train unsupervised anomaly detector (Isolation Forest) and baseline supervised classifiers (Logistic Regression, Random Forest)."
     },
     {
       "week": 7,
-      "dateRange": "Dec 14\u2013Dec 20, 2026",
-      "task": "Hyperparameter Tuning \u2014 Run GridSearchCV or RandomizedSearchCV on the top-performing model to optimize hyperparameters (e.g., max_depth, n_estimators) for improved purchase prediction recall."
+      "dateRange": "Feb 1–Feb 7, 2027",
+      "task": "Train tuned XGBoost/LightGBM failure predictors optimizing PR-AUC, recall at fixed false-alarm budget, and cost-weighted thresholds."
     },
     {
       "week": 8,
-      "dateRange": "Dec 21\u2013Dec 27, 2026",
-      "task": "Feature Importance & Interpretability \u2014 Plot feature importance rankings to identify the top 5 factors influencing customer buying decisions (e.g., PageValues, ProductRelated duration)."
+      "dateRange": "Feb 8–Feb 14, 2027",
+      "task": "Apply SHAP explanations to identify which sensor drifts drive specific machine alerts and generate human-readable alert reasons."
     },
     {
       "week": 9,
-      "dateRange": "Dec 28, 2026\u2013Jan 3, 2027",
-      "task": "Python Prediction Pipeline \u2014 Build an automated script (predict_pipeline.py) that loads the saved model using joblib and returns purchase probabilities on new batch CSV records."
+      "dateRange": "Feb 15–Feb 21, 2027",
+      "task": "Build a reusable inference pipeline (`predict_maintenance.py`) saving preprocessors/models via joblib and scoring batch CSV logs."
     },
     {
       "week": 10,
-      "dateRange": "Jan 4\u2013Jan 10, 2027",
-      "task": "Interactive Streamlit Web App \u2014 Build a simple Streamlit web interface (app.py) where business users can adjust session metric sliders and view real-time purchase predictions."
+      "dateRange": "Feb 22–Feb 28, 2027",
+      "task": "Create an interactive Streamlit Maintenance Dashboard where engineers inspect fleet risk rankings, sensor trends, and SHAP plots."
     },
     {
       "week": 11,
-      "dateRange": "Jan 11\u2013Jan 17, 2027",
-      "task": "Model Evaluation & Business Insights Report \u2014 Write a 3-page report summarizing model benchmarks, key commercial drivers, and data governance practices implemented."
+      "dateRange": "Mar 1–Mar 7, 2027",
+      "task": "Package model card, alert-fatigue cost analysis, Docker container, and unit tests for feature-engineering functions."
     },
     {
       "week": 12,
-      "dateRange": "Jan 18\u2013Jan 24, 2027",
-      "task": "Code Quality & GitHub Portfolio \u2014 Clean Jupyter notebooks, add markdown explanations, freeze dependencies in requirements.txt, write a project README, commit to GitHub, and record a demo video."
+      "dateRange": "Mar 8–Mar 14, 2027",
+      "task": "Write a 3-page Technical & Business Impact Report, polish notebooks, commit requirements/README, and publish to GitHub."
     }
   ]
 };
@@ -219,6 +289,7 @@ const modalBody = document.getElementById("modalBody");
 const weekTitle = document.getElementById("weekTitle");
 const weekMeta = document.getElementById("weekMeta");
 const modalStatus = document.getElementById("modalStatus");
+const pageStatus = document.getElementById("pageStatus");
 const copyBtn = document.getElementById("copyBtn");
 const closeBtn = document.getElementById("closeBtn");
 
@@ -228,26 +299,25 @@ let closeTimer = null;
 grid.innerHTML = (PLAN.weeks || []).map(w => `
   <div class="week-card-box">
     <div>
-      <div class="week-num" style="color:#38bdf8;">Week ${w.week}</div>
+      <div class="week-num" style="color:#10b981;">Week ${w.week}</div>
       <div class="week-sub" style="font-size:12px;color:#94a3b8;margin:4px 0 8px 0;">${escapeHtml(w.dateRange)}</div>
-      <div style="font-size:13px;color:#e2e8f0;line-height:1.4;">${escapeHtml(w.task)}</div>
+      <div class="week-card-task">${escapeHtml(w.task)}</div>
     </div>
     <div>
       <button class="btn-copy-direct" type="button" data-week-copy="${w.week}">
-        📋 Copy Week ${w.week} Email
+        Copy Week ${w.week} Email
       </button>
       <button class="btn-view-details" type="button" data-week-open="${w.week}">
-        View Details &amp; Scope →
+        View Details &amp; Scope &rarr;
       </button>
     </div>
   </div>
 `).join("");
 
-async function copyEmailForWeek(weekNum, btnElement) {
-  const w = (PLAN.weeks || []).find(x => x.week === weekNum);
-  if (!w) return;
+function buildEmailPayload(w) {
+  const subject = `Week ${w.week} Task Assignment — ${PLAN.name} (${w.dateRange})`;
   const text = [
-    `Subject: Week ${w.week} Task Assignment — ${PLAN.name} (${w.dateRange})`,
+    `Subject: ${subject}`,
     "",
     `Team Member: ${PLAN.name} (${PLAN.jobTitle})`,
     `Company: ${PLAN.company}`,
@@ -261,27 +331,66 @@ async function copyEmailForWeek(weekNum, btnElement) {
     "Project Context:",
     `${PLAN.projectDescription}`,
     "",
+    "Weekly Deliverables:",
+    "- Short weekly update (5-10 lines): completed work, findings, and next week's plan",
+    "- Work artifacts: repo link, notebooks, dashboards, docs, or screenshots",
+    "- Risks/blockers: anything blocked and what support you need",
+    "",
     "Regards,",
     "Project Lead",
     "mohan.gupta@ipeople-career.com"
   ].join("\n");
 
-  try {
+  const html = `<div style="font-family:Segoe UI,Arial,sans-serif;line-height:1.45;color:#111111;"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background:#f0f5fa;padding:18px;"><tr><td align="left"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="640" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #d1d5db;"><tr><td style="background:#046bd2;color:#ffffff;padding:18px;"><div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.92;">${escapeHtml(PLAN.company)} &mdash; Dec 2026 Cohort</div><div style="font-size:20px;font-weight:800;margin-top:6px;">${escapeHtml(subject)}</div><div style="font-size:13px;opacity:.92;margin-top:6px;">${escapeHtml(PLAN.name)} &middot; ${escapeHtml(PLAN.jobTitle)}</div></td></tr><tr><td style="padding:18px;"><div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Project</div><div style="font-size:15px;font-weight:700;color:#111111;margin-top:4px;">${escapeHtml(PLAN.projectName)}</div><div style="font-size:13px;color:#334155;margin-top:6px;">${escapeHtml(PLAN.projectDescription)}</div><div style="font-size:12px;color:#64748b;margin-top:8px;"><strong>Tools:</strong> ${escapeHtml(PLAN.tools)}</div><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border:1px solid #d1d5db;margin-top:14px;"><tr><td width="6" style="background:#046bd2;font-size:0;">&nbsp;</td><td style="padding:12px 14px;"><div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Week ${w.week} Task (${escapeHtml(w.dateRange)})</div><div style="font-size:14px;color:#111111;margin-top:6px;">${escapeHtml(w.task)}</div></td></tr></table><div style="margin-top:14px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#046bd2;font-weight:800;">Weekly Deliverables</div><ul style="margin:6px 0 0;padding-left:18px;font-size:13px;color:#334155;"><li>Short weekly update (5-10 lines): completed work, findings, and next week's plan</li><li>Work artifacts: repo link, notebooks, dashboards, docs, or screenshots</li><li>Risks/blockers: anything blocked and what support you need</li></ul><div style="margin-top:18px;"><div style="font-size:13px;color:#64748b;">Regards,</div><div style="font-size:14px;font-weight:800;color:#111111;margin-top:4px;">Project Lead</div><div style="font-size:13px;margin-top:2px;"><a href="mailto:mohan.gupta@ipeople-career.com" style="color:#046bd2;">mohan.gupta@ipeople-career.com</a></div></div></td></tr></table></td></tr></table></div>`;
+  return { text, html };
+}
+
+async function copyRich({ text, html }) {
+  if (navigator.clipboard && typeof navigator.clipboard.write === "function" && window.ClipboardItem && html) {
+    await navigator.clipboard.write([new ClipboardItem({
+      "text/plain": new Blob([text], { type: "text/plain" }),
+      "text/html": new Blob([html], { type: "text/html" })
+    })]);
+    return;
+  }
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
     await navigator.clipboard.writeText(text);
+    return;
+  }
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0";
+  document.body.appendChild(ta);
+  ta.focus(); ta.select();
+  const ok = document.execCommand("copy");
+  document.body.removeChild(ta);
+  if (!ok) throw new Error("Copy failed");
+}
+
+async function copyEmailForWeek(weekNum, btnElement) {
+  const w = (PLAN.weeks || []).find(x => x.week === weekNum);
+  if (!w) return;
+  try {
+    await copyRich(buildEmailPayload(w));
     if (btnElement) {
-      const originalText = btnElement.innerHTML;
-      btnElement.innerHTML = "✅ Copied to Clipboard!";
+      const originalText = btnElement.textContent;
+      btnElement.textContent = "Copied!";
       btnElement.style.background = "#059669";
       btnElement.style.borderColor = "#10b981";
       setTimeout(() => {
-        btnElement.innerHTML = originalText;
+        btnElement.textContent = originalText;
         btnElement.style.background = "";
         btnElement.style.borderColor = "";
       }, 2000);
     }
-    if (modalStatus) modalStatus.textContent = `✅ Copied Week ${w.week} email to clipboard!`;
+    const msg = `Copied Week ${w.week} email for ${PLAN.name} to clipboard.`;
+    if (modalStatus) modalStatus.textContent = msg;
+    if (pageStatus) pageStatus.textContent = msg;
   } catch (err) {
-    if (modalStatus) modalStatus.textContent = "Copy failed. Please copy manually.";
+    const msg = "Copy failed. Please copy manually.";
+    if (modalStatus) modalStatus.textContent = msg;
+    if (pageStatus) pageStatus.textContent = msg;
   }
 }
 
@@ -304,8 +413,8 @@ function buildModal(w) {
     </section>
     <section class="modal-section">
       <p class="section-label">Week ${w.week} Focus (${escapeHtml(w.dateRange)})</p>
-      <h3 class="modal-h3">${escapeHtml(w.task)}</h3>
-      <p class="modal-p" style="margin-top:8px;">Click the top <strong>'📋 Copy Email to Clipboard'</strong> button to copy this week's email template.</p>
+      <h3 class="modal-h3" style="line-height:1.4;">${escapeHtml(w.task)}</h3>
+      <p class="modal-p" style="margin-top:10px;">Use <strong>Copy Email to Clipboard</strong> above to copy a formatted plain-text + HTML email template.</p>
     </section>
   `;
 }
@@ -315,7 +424,7 @@ function openModal(weekNum) {
   if (!w) return;
   activeWeek = w;
   modalStatus.textContent = "";
-  weekMeta.textContent = `${escapeHtml(PLAN.name)} · Week ${w.week} (${escapeHtml(w.dateRange)})`;
+  weekMeta.textContent = `${PLAN.name} · Week ${w.week} (${w.dateRange})`;
   weekTitle.textContent = `Week ${w.week} Task Assignment`;
   modalBody.innerHTML = buildModal(w);
   if (typeof dialog.showModal === "function") {
@@ -340,15 +449,12 @@ function closeModal() {
 grid.addEventListener("click", e => {
   const copyBtnEl = e.target.closest("[data-week-copy]");
   if (copyBtnEl) {
-    const wNum = Number(copyBtnEl.getAttribute("data-week-copy"));
-    copyEmailForWeek(wNum, copyBtnEl);
+    copyEmailForWeek(Number(copyBtnEl.getAttribute("data-week-copy")), copyBtnEl);
     return;
   }
   const openBtnEl = e.target.closest("[data-week-open]");
   if (openBtnEl) {
-    const wNum = Number(openBtnEl.getAttribute("data-week-open"));
-    openModal(wNum);
-    return;
+    openModal(Number(openBtnEl.getAttribute("data-week-open")));
   }
 });
 
